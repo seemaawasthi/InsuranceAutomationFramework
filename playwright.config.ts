@@ -30,9 +30,15 @@ export default defineConfig({
     },
 
     reporter: [
-        ['list'],
-        ['html', { open: 'never' }],
-    ],
+    ['list'],
+    ['html', {
+        open: 'never',
+        outputFolder: 'playwright-report'
+    }],
+    ['json', {
+        outputFile: 'reports/results.json'
+    }]
+],
 
     use: {
         baseURL: 'http://localhost:3000',
