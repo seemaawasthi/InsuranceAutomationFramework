@@ -1,0 +1,30 @@
+[
+    {
+        "testId": "TC_01",
+        "scenario": "Verify login with valid credentials",
+        "email": "VALID_EMAIL",
+        "password": "VALID_PASSWORD",
+        "expectedResult": "success"
+    },
+    {
+        "testId": "TC_02",
+        "scenario": "Verify login with invalid password",
+        "email": "VALID_EMAIL",
+        "password": "WrongPassword123",
+        "expectedResult": "failure"
+    },
+    {
+        "testId": "TC_03",
+        "scenario": "Verify login with invalid email",
+        "email": "invalid@example.test",
+        "password": "VALID_PASSWORD",
+        "expectedResult": "failure"
+    },
+    {
+        "testId": "TC_04",
+        "scenario": "Verify login with invalid credentials",
+        "email": "invalid@example.test",
+        "password": "WrongPassword123",
+        "expectedResult": "failure"
+    }
+]

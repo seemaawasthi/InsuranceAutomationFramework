@@ -1,0 +1,23 @@
+
+# Playwright
+node_modules/
+/test-results/
+/playwright-report/
+/blob-report/
+/playwright/.cache/
+/playwright/.auth/
+# Sensitive credentials
+.env
+.env.*
+!.env.example
+
+# Authentication session
+playwright/.auth/
+
+# Dependencies
+node_modules/
+
+# Playwright reports
+playwright-report/
+test-results/
+motorclaim-demo/data/

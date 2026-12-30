@@ -1,0 +1,5 @@
+DEMO ACCIDENT REPORT
+Reference: ACC-DEMO-2001
+Location: Demo City, East Road
+Description: Synthetic rear bumper damage.
+This is fictional training data, not an official accident report.
