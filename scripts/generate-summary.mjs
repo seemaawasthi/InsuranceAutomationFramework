@@ -16,6 +16,9 @@ const passRate = total > 0
     ? ((passed / total) * 100).toFixed(2)
     : '0.00';
 
+const workers = report.config.workers;
+const environment = process.env.CI ? 'CI/CD' : 'Local';
+
 const summary = `
 # Motor Insurance Automation Report
 
@@ -27,6 +30,8 @@ const summary = `
 | Skipped | ${skipped} |
 | Flaky | ${flaky} |
 | Pass Rate | ${passRate}% |
+| Configured Workers | ${workers} |
+| Environment | ${environment} |
 | Duration | ${duration} seconds |
 `;
 
